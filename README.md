@@ -1,16 +1,14 @@
 <!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=180&section=header&text=Matt%20L%C3%B3pez&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=soymattlpzz%20%C2%B7%20Full-Stack%20Developer%20%26%20Entrepreneur&descSize=16&descAlignY=58" width="100%" alt="Matt López header"/>
+<img src="./assets/header.svg" width="100%" alt="Matt López · soymattlpzz"/>
 
-<a href="https://github.com/MattLpzZ">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=Webs+%C2%B7+ERPs+%C2%B7+Bots+%C2%B7+Infraestructura+VPS;Tu+departamento+IT+completo+en+un+solo+MRR;Laravel+%2B+React+%2B+Cloudflare+%2B+n8n;Hecho+en+Rep%C3%BAblica+Dominicana+%F0%9F%87%A9%F0%9F%87%B4" alt="Typing SVG"/>
-</a>
+<img src="./assets/typing.svg" alt="Webs · ERPs · Bots · Infraestructura VPS"/>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=MattLpzZ&label=Visitas&color=1f6feb&style=flat-square" alt="visitas"/>
-<img src="https://img.shields.io/badge/Puerto%20Plata-Rep%C3%BAblica%20Dominicana-0d1117?style=flat-square&logo=googlemaps&logoColor=white" alt="ubicación"/>
+<img src="https://img.shields.io/badge/Puerto_Plata-RD-0d1117?style=flat-square" alt="ubicacion"/>
 <img src="https://img.shields.io/badge/Abierto%20a-proyectos-2ea043?style=flat-square" alt="disponible"/>
 
 </div>
@@ -58,7 +56,7 @@ modelo:     "Soy el departamento IT completo del cliente:
       <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
       <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
       <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white"/>
-      <img src="https://img.shields.io/badge/MySQL_8-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
       <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
     </td>
   </tr>
@@ -78,7 +76,7 @@ modelo:     "Soy el departamento IT completo del cliente:
     <td>
       <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
       <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logo=remotion&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Remotion-0B84F3?style=for-the-badge&logo=react&logoColor=white"/>
     </td>
   </tr>
 </table>
@@ -102,7 +100,6 @@ modelo:     "Soy el departamento IT completo del cliente:
 
 <img src="https://streak-stats.demolab.com?user=MattLpzZ&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8957E5&fire=8957E5&currStreakLabel=8957E5" alt="GitHub streak" height="165"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MattLpzZ&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&area_color=1f6feb&hide_border=true&custom_title=Actividad%20reciente" alt="Activity graph" width="100%"/>
 
 </div>
 
@@ -133,6 +130,6 @@ modelo:     "Soy el departamento IT completo del cliente:
 
 <sub>⚡ Construyendo sistemas, no solo páginas — desde Puerto Plata para el mundo.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" width="100%"/>
+<img src="./assets/footer.svg" width="100%"/>
 
 </div>
