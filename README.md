@@ -1,27 +1,30 @@
-<!-- ═══════════════════════════  HEADER  ═══════════════════════════ -->
 <div align="center">
 
-<img src="./assets/header.svg" width="100%" alt="Matt López · soymattlpzz"/>
+```
+ __  __   _ _____ _____ _  _ _____      __  _    ___  ___ ___ ____
+|  \/  | /_\_   _|_   _| || | __\ \    / / | |  / _ \| _ \ __|_  /
+| |\/| |/ _ \| |   | | | __ | _| \ \/\/ /  | |_| (_) |  _/ _| / /
+|_|  |_/_/ \_\_|   |_| |_||_|___| \_/\_/   |____\___/|_| |___/___|
+```
 
-<img src="./assets/typing.svg" alt="Webs · ERPs · Bots · Infraestructura VPS"/>
+### `soymattlpzz` · Full-Stack Developer & Entrepreneur
 
-<br/>
+**Webs · ERPs · Bots · Infraestructura VPS** — desde Puerto Plata, República Dominicana
 
+<img src="https://img.shields.io/badge/Abierto_a-proyectos-2ea043?style=flat-square" alt="disponible"/>
 <img src="https://komarev.com/ghpvc/?username=MattLpzZ&label=Visitas&color=1f6feb&style=flat-square" alt="visitas"/>
-<img src="https://img.shields.io/badge/Puerto_Plata-RD-0d1117?style=flat-square" alt="ubicacion"/>
-<img src="https://img.shields.io/badge/Abierto%20a-proyectos-2ea043?style=flat-square" alt="disponible"/>
 
 </div>
 
-<br/>
+---
 
 ## 👾 `> whoami`
 
 ```yaml
-nombre:     Matt López
-alias:      soymattlpzz
-base:       Puerto Plata, República Dominicana 🇩🇴
-rol:        Full-Stack Developer & Entrepreneur
+nombre:   Matthew López
+alias:    soymattlpzz
+base:     Puerto Plata, RD
+rol:      Full-Stack Developer & Entrepreneur
 
 construyo:
   - Webs y landing pages de alto rendimiento
@@ -29,11 +32,19 @@ construyo:
   - Bots y automatizaciones (n8n + IA)
   - Infraestructura VPS, deploys y soporte
 
-modelo:     "Soy el departamento IT completo del cliente:
-             dominio, hosting, SSL, deploys y soporte — en un solo MRR."
+modelo: >
+  Soy el departamento IT completo del cliente:
+  dominio, hosting, SSL, deploys y soporte — en un solo MRR.
 ```
 
-<br/>
+## 💼 Lo que hago por tu negocio
+
+| | Servicio | Qué recibes |
+|:-:|---|---|
+| 🌐 | **Web & Landing Pages** | Sitios rápidos, SEO-ready y con diseño boutique |
+| 🧩 | **ERPs & Paneles a medida** | Inventario, ventas, clientes y reportes en un solo lugar |
+| 🤖 | **Automatizaciones & Agentes IA** | Bots en WhatsApp, flujos n8n y agentes corporativos |
+| ☁️ | **Infraestructura gestionada** | Dominio, hosting, SSL, backups, deploys y soporte (MRR) |
 
 ## 🛠️ Tech Stack
 
@@ -81,41 +92,25 @@ modelo:     "Soy el departamento IT completo del cliente:
   </tr>
 </table>
 
-<br/>
-
-## 💼 Lo que hago por tu negocio
-
-| | Servicio | Qué recibes |
-|:-:|---|---|
-| 🌐 | **Web & Landing Pages** | Sitios rápidos, SEO-ready y con diseño boutique |
-| 🧩 | **ERPs & Paneles a medida** | Inventario, ventas, clientes y reportes en un solo lugar |
-| 🤖 | **Automatizaciones & Agentes IA** | Bots en WhatsApp, flujos n8n y agentes corporativos |
-| ☁️ | **Infraestructura gestionada** | Dominio, hosting, SSL, backups, deploys y soporte (MRR) |
-
-<br/>
-
 ## 📊 GitHub Stats
 
 <div align="center">
-
 <img src="https://streak-stats.demolab.com?user=MattLpzZ&theme=github-dark-blue&hide_border=true&background=0D1117&ring=8957E5&fire=8957E5&currStreakLabel=8957E5" alt="GitHub streak" height="165"/>
-
-
 </div>
 
-<br/>
+<!--
+  🐍 SERPIENTE (opcional) — descomenta este bloque SOLO después de:
+  1) subir .github/workflows/snake.yml a este repo
+  2) Actions → Generate Snake → Run workflow (crea la rama "output")
 
 ## 🐍 Contributions
-
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MattLpzZ/MattLpzZ/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MattLpzZ/MattLpzZ/output/github-snake.svg"/>
-  <img alt="snake animation" src="https://raw.githubusercontent.com/MattLpzZ/MattLpzZ/output/github-snake-dark.svg"/>
+  <img alt="snake animation" src="https://raw.githubusercontent.com/MattLpzZ/MattLpzZ/output/github-snake.svg"/>
 </picture>
 </div>
-
-<br/>
+-->
 
 ## 📫 Hablemos
 
@@ -123,13 +118,13 @@ modelo:     "Soy el departamento IT completo del cliente:
 
 <a href="https://instagram.com/soymattlpzz"><img src="https://img.shields.io/badge/Instagram-@soymattlpzz-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <!-- Reemplaza TU_CORREO y TU_NUMERO antes de publicar -->
-<a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Email-Escríbeme-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://wa.me/TU_NUMERO"><img src="https://img.shields.io/badge/WhatsApp-Hablemos-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 
-<br/><br/>
+<br/>
 
-<sub>⚡ Construyendo sistemas, no solo páginas — desde Puerto Plata para el mundo.</sub>
-
-<img src="./assets/footer.svg" width="100%"/>
+```
+> Construyendo sistemas, no solo páginas — desde Puerto Plata para el mundo.
+```
 
 </div>
